@@ -1,0 +1,8 @@
+# Secrets: never upload
+.env
+.streamlit/secrets.toml
+
+# Local files
+questions_log.csv
+__pycache__/
+.gradio/
